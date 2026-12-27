@@ -1,0 +1,455 @@
+{
+  "verifiedDate": "2026-12-26",
+  "verifiedLabel": "Pricing verified Dec 2026",
+  "currency": "USD",
+  "notes": "Regular list prices from official vendor pages on 2026-12-26. Introductory promotions excluded. See methodology.",
+  "features": [
+    {
+      "id": "quickbooks",
+      "label": "Two-way QuickBooks sync"
+    },
+    {
+      "id": "sms",
+      "label": "Automated SMS / reminders"
+    },
+    {
+      "id": "booking",
+      "label": "Online booking"
+    },
+    {
+      "id": "gps",
+      "label": "GPS / dispatch routing"
+    },
+    {
+      "id": "proposals",
+      "label": "Proposals / good-better-best quoting"
+    }
+  ],
+  "vendors": [
+    {
+      "id": "jobber",
+      "name": "Jobber",
+      "quoteOnly": false,
+      "pricingUrl": "https://www.getjobber.com/pricing/",
+      "sourceUrls": [
+        "https://www.getjobber.com/pricing/"
+      ],
+      "verifiedDate": "2026-12-26",
+      "extraUserMonthly": 29,
+      "card": {
+        "percent": 0.029,
+        "fixed": 0.3,
+        "label": "2.9% + 30¢ online card"
+      },
+      "plans": [
+        {
+          "id": "core",
+          "name": "Core",
+          "tiers": [
+            {
+              "key": "justMe",
+              "included": 1,
+              "annual": 29,
+              "monthly": 49,
+              "annualContractMonthly": 39
+            }
+          ],
+          "features": {
+            "quickbooks": false,
+            "sms": false,
+            "booking": true,
+            "gps": false,
+            "proposals": false
+          }
+        },
+        {
+          "id": "connect",
+          "name": "Connect",
+          "tiers": [
+            {
+              "key": "justMe",
+              "included": 1,
+              "annual": 99,
+              "monthly": 139,
+              "annualContractMonthly": 119
+            },
+            {
+              "key": "twoToFive",
+              "included": 5,
+              "annual": 149,
+              "monthly": 199,
+              "annualContractMonthly": 169
+            },
+            {
+              "key": "sixToTen",
+              "included": 10,
+              "annual": 229,
+              "monthly": 299,
+              "annualContractMonthly": 259
+            },
+            {
+              "key": "elevenToFifteen",
+              "included": 15,
+              "annual": 299,
+              "monthly": 399,
+              "annualContractMonthly": 339
+            }
+          ],
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": false
+          }
+        },
+        {
+          "id": "grow",
+          "name": "Grow",
+          "tiers": [
+            {
+              "key": "justMe",
+              "included": 1,
+              "annual": 149,
+              "monthly": 199,
+              "annualContractMonthly": 169
+            },
+            {
+              "key": "twoToFive",
+              "included": 5,
+              "annual": 229,
+              "monthly": 299,
+              "annualContractMonthly": 259
+            },
+            {
+              "key": "sixToTen",
+              "included": 10,
+              "annual": 299,
+              "monthly": 399,
+              "annualContractMonthly": 349
+            },
+            {
+              "key": "elevenToFifteen",
+              "included": 15,
+              "annual": 399,
+              "monthly": 499,
+              "annualContractMonthly": 429
+            }
+          ],
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": true
+          }
+        },
+        {
+          "id": "plus",
+          "name": "Plus",
+          "tiers": [
+            {
+              "key": "twoToFive",
+              "included": 5,
+              "annual": 399,
+              "monthly": 499,
+              "annualContractMonthly": 439
+            },
+            {
+              "key": "sixToTen",
+              "included": 10,
+              "annual": 449,
+              "monthly": 599,
+              "annualContractMonthly": 499
+            },
+            {
+              "key": "elevenToFifteen",
+              "included": 15,
+              "annual": 529,
+              "monthly": 699,
+              "annualContractMonthly": 599
+            }
+          ],
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "housecall",
+      "name": "Housecall Pro",
+      "quoteOnly": false,
+      "pricingUrl": "https://www.housecallpro.com/pricing/",
+      "sourceUrls": [
+        "https://www.housecallpro.com/pricing/",
+        "https://www.housecallpro.com/pricing-revamp/",
+        "https://help.housecallpro.com/en/articles/2046930-housecall-pro-payment-processing-options"
+      ],
+      "verifiedDate": "2026-12-26",
+      "card": {
+        "percent": 0.0299,
+        "fixed": 0,
+        "label": "2.99% customer-entered online card"
+      },
+      "plans": [
+        {
+          "id": "basic",
+          "name": "Basic",
+          "included": 1,
+          "extraUser": null,
+          "annual": 59,
+          "monthly": 79,
+          "features": {
+            "quickbooks": false,
+            "sms": true,
+            "booking": true,
+            "gps": false,
+            "proposals": false
+          }
+        },
+        {
+          "id": "essentials",
+          "name": "Essentials",
+          "included": 5,
+          "extraUser": null,
+          "annual": 149,
+          "monthly": 189,
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": false
+          }
+        },
+        {
+          "id": "max",
+          "name": "MAX",
+          "included": 8,
+          "extraUser": 35,
+          "annual": 299,
+          "monthly": 329,
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "servicem8",
+      "name": "ServiceM8",
+      "quoteOnly": false,
+      "pricingUrl": "https://www.servicem8.com/pricing",
+      "sourceUrls": [
+        "https://www.servicem8.com/pricing",
+        "https://support.servicem8.com/help-center/servicem8-add-ons/servicem8-pay/servicem8-pay-card-processing-fees-payout-speed"
+      ],
+      "verifiedDate": "2026-12-26",
+      "card": {
+        "percent": 0.0305,
+        "fixed": 0.3,
+        "label": "3.05% + 30¢ US standard domestic card"
+      },
+      "plans": [
+        {
+          "id": "free",
+          "name": "Free",
+          "monthly": 0,
+          "annual": 0,
+          "users": 1,
+          "jobs": 30,
+          "smsEach": 0.1,
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": false
+          }
+        },
+        {
+          "id": "starter",
+          "name": "Starter",
+          "monthly": 29,
+          "annual": 29,
+          "users": null,
+          "jobs": 50,
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": false
+          }
+        },
+        {
+          "id": "growing",
+          "name": "Growing",
+          "monthly": 79,
+          "annual": 79,
+          "users": null,
+          "jobs": 150,
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": true
+          }
+        },
+        {
+          "id": "premium",
+          "name": "Premium",
+          "monthly": 149,
+          "annual": 149,
+          "users": null,
+          "jobs": 500,
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": true
+          }
+        },
+        {
+          "id": "premiumplus",
+          "name": "Premium Plus",
+          "monthly": 349,
+          "annual": 349,
+          "users": null,
+          "jobs": 1500,
+          "extraJob": 0.2,
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "gorilladesk",
+      "name": "GorillaDesk",
+      "quoteOnly": false,
+      "pricingUrl": "https://gorilladesk.com/pricing/",
+      "sourceUrls": [
+        "https://gorilladesk.com/pricing/",
+        "https://stripe.com/pricing"
+      ],
+      "verifiedDate": "2026-12-26",
+      "smsNumberMonthly": 5,
+      "card": {
+        "percent": 0.029,
+        "fixed": 0.3,
+        "label": "Stripe 2.9% + 30¢ (GorillaDesk uses Stripe or Square)"
+      },
+      "plans": [
+        {
+          "id": "basic",
+          "name": "Basic",
+          "features": {
+            "quickbooks": false,
+            "sms": true,
+            "booking": false,
+            "gps": true,
+            "proposals": false
+          }
+        },
+        {
+          "id": "pro",
+          "name": "Pro",
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": false
+          }
+        },
+        {
+          "id": "growth",
+          "name": "Growth",
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": true
+          }
+        }
+      ]
+    },
+    {
+      "id": "workiz",
+      "name": "Workiz",
+      "quoteOnly": true,
+      "pricingUrl": "https://www.workiz.com/pricing-plans/",
+      "sourceUrls": [
+        "https://www.workiz.com/pricing-plans/"
+      ],
+      "verifiedDate": "2026-12-26",
+      "quoteNote": "Quote only on Dec 26, 2026. Standard, Pro, and Ultimate each say Request pricing. No public dollar price is shown.",
+      "plans": [
+        {
+          "id": "standard",
+          "name": "Standard",
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": false
+          }
+        },
+        {
+          "id": "pro",
+          "name": "Pro",
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": false
+          }
+        },
+        {
+          "id": "ultimate",
+          "name": "Ultimate",
+          "features": {
+            "quickbooks": true,
+            "sms": true,
+            "booking": true,
+            "gps": true,
+            "proposals": true
+          }
+        }
+      ]
+    }
+  ],
+  "quoteOnlyReferences": [
+    {
+      "id": "fieldpulse",
+      "name": "FieldPulse",
+      "url": "https://www.fieldpulse.com/pricing",
+      "note": "Custom quote only on Dec 26, 2026."
+    },
+    {
+      "id": "servicetitan",
+      "name": "ServiceTitan",
+      "url": "https://www.servicetitan.com/pricing",
+      "note": "Quote only on Dec 26, 2026. No public price is listed, so no estimate is shown."
+    }
+  ]
+}

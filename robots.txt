@@ -1,0 +1,4 @@
+User-agent: *
+Allow: /
+
+Sitemap: https://jpic415-cmyk.github.io/field-service-cost-calculator/sitemap.xml

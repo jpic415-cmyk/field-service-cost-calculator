@@ -1,0 +1,41 @@
+{
+  "_readme": "All outbound vendor links come from this file. Each url stays a PLACEHOLDER until Jason approves affiliate signups and a real tracking link is pasted. After editing, run node scripts/build.mjs. Until a link is swapped, buttons go to the vendor's official pricing or trial page.",
+  "status": "PLACEHOLDER_SWAP_AFTER_APPROVAL",
+  "links": {
+    "jobber": {
+      "name": "Jobber",
+      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/jobber",
+      "fallback": "https://www.getjobber.com/pricing/",
+      "program": "https://www.getjobber.com/partners/",
+      "network": "PartnerStack"
+    },
+    "housecall": {
+      "name": "Housecall Pro",
+      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/housecall",
+      "fallback": "https://www.housecallpro.com/pricing/",
+      "program": "https://www.housecallpro.com/partners/",
+      "network": "PartnerStack"
+    },
+    "servicem8": {
+      "name": "ServiceM8",
+      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/servicem8",
+      "fallback": "https://www.servicem8.com/pricing",
+      "program": "https://www.servicem8.com/partner-program",
+      "network": "PartnerStack"
+    },
+    "gorilladesk": {
+      "name": "GorillaDesk",
+      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/gorilladesk",
+      "fallback": "https://gorilladesk.com/pricing/",
+      "program": "https://gorilladesk.com/affiliate-program/",
+      "network": "Direct affiliate program"
+    },
+    "workiz": {
+      "name": "Workiz",
+      "url": "https://PLACEHOLDER_SWAP_AFTER_APPROVAL.example/workiz",
+      "fallback": "https://www.workiz.com/pricing-plans/",
+      "program": "https://www.workiz.com/partners/",
+      "network": "Direct / PartnerStack"
+    }
+  }
+}
